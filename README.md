@@ -75,7 +75,6 @@ Everything is in `data/tracker.db`, which git ignores. **Settings > Download bac
 
 - One exchange rate per currency is used for all dates.
 - Closing odds have to be entered or imported. There is no odds feed.
-- My own copy also reads my bookmaker accounts directly. That reader isn't included here, so the app hides its Sync buttons.
 - Tested on macOS only.
 
 ## Tests
