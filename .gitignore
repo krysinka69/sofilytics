@@ -1,0 +1,16 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+online/dist/
+.wrangler/
+AGENTS.md
+.DS_Store
+
+# Personal data: the database, its backups, and exports
+data/
+*.db
+*.db-*
+*.csv
+*-session.json
+.env*
